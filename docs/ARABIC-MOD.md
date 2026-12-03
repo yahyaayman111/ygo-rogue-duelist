@@ -202,6 +202,19 @@ pack legality, completeness, archetype coverage, art and openings.
 `test_expansion.py` exercises every character draft, the nine-duel campaign,
 shops, curses and save recovery.
 
+## Visual verification
+
+`tools/capture_all.ps1` extracts `assets/web` from the built APK, serves it on
+localhost and runs `tools/ar_shots_all.cjs` in Chrome. The run switches the
+game to Arabic, dismisses the first-run dialogs, and captures the menu, the
+release notes, the Collection, a card's details (name, Type, Attribute, stats
+and effect text), Settings and character select into `temp/ar-final/`.
+
+The reviewed screenshots are committed under `docs/screenshots/` and linked
+from the README. Re-run the script after changing translations; if a screen
+shows English, add the string to `data/i18n/ui/ar.overrides.json`, rebuild the
+bundles and the APK, and capture again.
+
 ## Current limitations
 
 - The interface is machine-translated (all 5,100+ catalog strings) with curated

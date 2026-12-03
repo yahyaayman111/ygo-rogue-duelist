@@ -98,6 +98,22 @@ python tools/build_android.py
 [docs/ARABIC-MOD.md](docs/ARABIC-MOD.md)، ويغطي الحزم المخصّصة والبطاقات
 المخصّصة وتوليد أغلفة الحزم.
 
+## صور من اللعبة
+
+لقطات من النسخة العربية داخل اللعبة (الواجهة، البطاقات، نصوص التأثيرات):
+
+| القائمة | المقتنيات |
+| --- | --- |
+| ![القائمة الرئيسية بالعربية](docs/screenshots/01-menu.png) | ![المقتنيات وأسماء البطاقات بالعربية](docs/screenshots/03-collection.png) |
+
+| تفاصيل البطاقة | الإعدادات |
+| --- | --- |
+| ![اسم البطاقة وتأثيرها بالعربية](docs/screenshots/04-card-details.png) | ![الإعدادات بالعربية](docs/screenshots/05-settings.png) |
+
+| ملاحظات الإصدار | بدء جولة جديدة |
+| --- | --- |
+| ![ملاحظات الإصدار بالعربية](docs/screenshots/02-patch-notes.png) | ![اختيار المبارز بالعربية](docs/screenshots/06-new-run.png) |
+
 ## الاختبارات
 
 ```powershell
