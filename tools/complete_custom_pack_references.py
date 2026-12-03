@@ -17,6 +17,7 @@ PACK_ARCHETYPES={
  'CUSTOM-SAVAGE-WILDS':('Worm',),
  'CUSTOM-STONE-AND-STEEL':('Millennium','Sphinx'),
  'CUSTOM-STORM-TIDE':('Penguin','Thunder Dragon'),
+ 'CUSTOM-VANQUISH-SOUL':('Vanquish Soul',),
 }
 
 def member(c,code):
@@ -50,9 +51,15 @@ def complete(packs):
  return changes
 
 if __name__=='__main__':
- path=ROOT/'data/packs.json';raw=path.read_bytes().decode('utf8');packs=json.loads(raw);changes=complete(packs)
+ path=ROOT/'data/packs.json';custom_path=ROOT/'data/custom-packs.json'
+ packs=json.loads(path.read_text(encoding='utf8'))
+ custom=json.loads(custom_path.read_text(encoding='utf8')) if custom_path.exists() else []
+ base_ids={p['id'] for p in packs};custom_ids={p['id'] for p in custom}
+ if base_ids&custom_ids:raise SystemExit(f'Pack IDs occur in both manifests: {sorted(base_ids&custom_ids)}')
+ packs.extend(custom);changes=complete(packs)
  if '--apply' in sys.argv:
-  path.write_bytes((json.dumps(packs,indent=2)+'\n').replace('\n','\r\n').encode('utf8'))
+  path.write_bytes((json.dumps([p for p in packs if p['id'] in base_ids],indent=2)+'\n').replace('\n','\r\n').encode('utf8'))
+  if custom_path.exists():custom_path.write_bytes((json.dumps([p for p in packs if p['id'] in custom_ids],indent=2)+'\n').replace('\n','\r\n').encode('utf8'))
  sys.stdout.reconfigure(encoding='utf8')
  by={}
  for row in changes:by.setdefault(row['pack'],[]).append(row)

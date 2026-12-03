@@ -1,0 +1,20 @@
+{
+  "_notes": "Cards present in the bundled EDOPro database but outside the game's default era pool. Add IDs here, then run python tools/add_official_cards.py. Keep custom/fantasy cards in data/custom-cards.json instead.",
+  "set_name": "Vanquish Soul",
+  "cards": [
+    {"id": 27345070, "rarity": "Common"},
+    {"id": 91073013, "rarity": "Rare"},
+    {"id": 80738884, "rarity": "Rare"},
+    {"id": 29280200, "rarity": "Rare"},
+    {"id": 91951471, "rarity": "Common"},
+    {"id": 92895501, "rarity": "Rare"},
+    {"id": 9091064, "rarity": "Rare"},
+    {"id": 66401502, "rarity": "Common"},
+    {"id": 55688914, "rarity": "Common"},
+    {"id": 29302858, "rarity": "Rare"},
+    {"id": 60883493, "rarity": "Common"},
+    {"id": 53330789, "rarity": "Common"},
+    {"id": 28168628, "rarity": "Rare", "setcodes": [406], "note": "The bundled CDB leaves the Vanquish Soul setcode off this Link monster."},
+    {"id": 54562327, "rarity": "Common", "setcodes": [406], "note": "The bundled CDB leaves the Vanquish Soul setcode off this Spell."}
+  ]
+}

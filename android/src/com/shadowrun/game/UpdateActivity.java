@@ -231,7 +231,7 @@ public final class UpdateActivity extends Activity {
                     byte[] buf=new byte[65536];long copied=0;int n;while((n=in.read(buf))!=-1){ensureOpen();out.write(buf,0,n);copied+=n;staged.update(copied);}session.fsync(out);
                 }
                 ensureOpen();
-                Intent result=new Intent(this,UpdateActivity.class).setAction("com.shadowrun.game.UPDATE_RESULT").setData(Uri.parse("shadow-update:"+sessionId)).putExtra("language",zh?"zh":"en").addFlags(Intent.FLAG_ACTIVITY_NEW_TASK|Intent.FLAG_ACTIVITY_SINGLE_TOP|Intent.FLAG_ACTIVITY_CLEAR_TOP);
+                Intent result=new Intent(this,UpdateActivity.class).setAction("com.shadowrun.game.arabic.UPDATE_RESULT").setData(Uri.parse("shadow-update:"+sessionId)).putExtra("language",zh?"zh":"en").addFlags(Intent.FLAG_ACTIVITY_NEW_TASK|Intent.FLAG_ACTIVITY_SINGLE_TOP|Intent.FLAG_ACTIVITY_CLEAR_TOP);
                 int flags=PendingIntent.FLAG_UPDATE_CURRENT;if(Build.VERSION.SDK_INT>=31)flags|=PendingIntent.FLAG_MUTABLE;
                 try(PackageInstaller.Session session=installer.openSession(sessionId)){
                     ActivityOptions options=ActivityOptions.makeBasic();

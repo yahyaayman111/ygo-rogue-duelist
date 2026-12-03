@@ -99,7 +99,14 @@ def pack_archetype_relics(pack_id):
  _pack_relics[pack_id]=out;return out
 
 def install(g):
- g.CARDS=json.loads((g.ROOT/'data/era-cards.json').read_text(encoding='utf8'))+custom_cards.CARDS
+ era_cards=json.loads((g.ROOT/'data/era-cards.json').read_text(encoding='utf8'))
+ official_cards=json.loads((g.ROOT/'data/official-additions.json').read_text(encoding='utf8'))
+ era_ids={c['id'] for c in era_cards}
+ official_ids=[c['id'] for c in official_cards]
+ custom_ids={c['id'] for c in custom_cards.CARDS}
+ if len(official_ids)!=len(set(official_ids)) or era_ids.intersection(official_ids) or custom_ids.intersection(official_ids):
+  raise ValueError('Official card additions contain duplicate IDs or IDs already in the era pool')
+ g.CARDS=era_cards+official_cards+custom_cards.CARDS
  g.BY_ID={c['id']:c for c in g.CARDS};g.BY_NAME={c['name']:c for c in g.CARDS}
  # Pre-errata cards keep their passcode; the build bundles the matching script.
  for cid,row in json.loads((g.ROOT/'data/pre-errata.json').read_text(encoding='utf8'))['cards'].items():g.BY_ID[int(cid)]['desc']=row['desc']

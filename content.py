@@ -1,7 +1,10 @@
 """Offline campaign content. Published WCT 2004 opponent lists."""
 import json
 from pathlib import Path
-PACKS=json.loads((Path(__file__).parent/'data/packs.json').read_text(encoding='utf8'))
+ROOT=Path(__file__).parent
+PACKS=json.loads((ROOT/'data/packs.json').read_text(encoding='utf8'))
+custom_pack_file=ROOT/'data/custom-packs.json'
+if custom_pack_file.exists():PACKS.extend(json.loads(custom_pack_file.read_text(encoding='utf8')))
 import custom_cards
 custom_cards.install_packs(PACKS)
 from pack_merges import merge_pack_catalog
@@ -23,6 +26,7 @@ PACK_BY_ID.update({old:PACK_BY_ID[new] for old,new in PACK_ALIASES.items()})
 def _fill_millennium_puzzles():
  root=Path(__file__).parent
  rows=json.loads((root/'data/era-cards.json').read_text(encoding='utf8'))
+ rows+=json.loads((root/'data/official-additions.json').read_text(encoding='utf8'))
  era={c['id']:c['type'] for c in rows};names={c['id']:c['name'] for c in rows}
  aliases={int(k):v for k,v in json.loads((root/'data/card-aliases.json').read_text(encoding='utf8')).items()}
  kinds={'WC4-20':'Spell','WC4-21':'Trap','WC4-22':'Monster','WC4-23':None}

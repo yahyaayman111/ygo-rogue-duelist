@@ -1,0 +1,566 @@
+[
+  {
+    "id": 9091064,
+    "name": "Vanquish Soul Jiaolong",
+    "desc": "If you reveal a card(s) in your hand to activate a \"Vanquish Soul\" card or effect (except during the Damage Step): You can Special Summon this card from your hand. (Quick Effect): You can activate 1 of these effects, by revealing monster(s) in your hand with the listed Attribute(s);\n● FIRE: Change the battle position of 1 monster on the field.\n● 2 FIRE: Add 1 \"Vanquish Soul\" card from your Deck to your hand, except \"Vanquish Soul Jiaolong\".\nYou can only use each effect of \"Vanquish Soul Jiaolong\" once per turn, and cannot activate more than 1 in the same Chain.",
+    "type": "Effect Monster",
+    "race": "Wyrm",
+    "attribute": "FIRE",
+    "level": 5,
+    "atk": 2400,
+    "defense": 2100,
+    "date": "",
+    "sets": [
+      {
+        "name": "Vanquish Soul",
+        "rarity": "Rare"
+      }
+    ],
+    "image": "https://arab-duelists.com/media/cards/9091064.jpg",
+    "data": {
+      "code": 9091064,
+      "alias": 0,
+      "setcodes": [
+        406
+      ],
+      "type": 33,
+      "level": 5,
+      "attribute": 4,
+      "race": "8388608",
+      "attack": 2400,
+      "defense": 2100,
+      "lscale": 0,
+      "rscale": 0,
+      "link_marker": 0
+    },
+    "strings": [
+      "Special Summon this card from your hand",
+      "Activate 1 effect according to Attribute(s)",
+      "FIRE: Change the battle position of 1 monster",
+      "FIRE & FIRE: Search 1 \"Vanquish Soul\" card"
+    ]
+  },
+  {
+    "id": 27345070,
+    "name": "Vanquish Soul - Continue?",
+    "desc": "Pay 500 LP, then target 1 \"Vanquish Soul\" monster in your GY; either add it to your hand or Special Summon it in Defense Position. You can only activate 1 \"Vanquish Soul - Continue?\" per turn.",
+    "type": "Spell Card",
+    "race": "Quick-Play",
+    "attribute": "",
+    "level": 0,
+    "atk": 0,
+    "defense": 0,
+    "date": "",
+    "sets": [
+      {
+        "name": "Vanquish Soul",
+        "rarity": "Common"
+      }
+    ],
+    "image": "https://arab-duelists.com/media/cards/27345070.jpg",
+    "data": {
+      "code": 27345070,
+      "alias": 0,
+      "setcodes": [
+        406
+      ],
+      "type": 65538,
+      "level": 0,
+      "attribute": 0,
+      "race": "0",
+      "attack": 0,
+      "defense": 0,
+      "lscale": 0,
+      "rscale": 0,
+      "link_marker": 0
+    },
+    "strings": [
+      "Add to hand or Special Summon 1 \"Vanquish Soul\" monster in your GY",
+      "Special Summon it in Defense Position"
+    ]
+  },
+  {
+    "id": 28168628,
+    "name": "Rock of the Vanquisher",
+    "desc": "1 \"Vanquish Soul\" monster\nCannot be used as Link Material. While you control a \"Vanquish Soul\" monster, your opponent's monsters can only target monsters you control with the highest ATK (their choice, if tied) for attacks. During the Main Phase (Quick Effect): You can activate 1 of these effects;\n● Special Summon 1 \"Vanquish Soul\" monster from your hand.\n● Add 1 \"Vanquish Soul\" monster from your GY to your hand.\nYou can only use this effect of \"Rock of the Vanquisher\" once per turn.",
+    "type": "Link Monster",
+    "race": "Rock",
+    "attribute": "DARK",
+    "level": 1,
+    "atk": 0,
+    "defense": 2,
+    "date": "",
+    "sets": [
+      {
+        "name": "Vanquish Soul",
+        "rarity": "Rare"
+      }
+    ],
+    "image": "https://arab-duelists.com/media/cards/28168628.jpg",
+    "data": {
+      "code": 28168628,
+      "alias": 0,
+      "setcodes": [
+        406
+      ],
+      "type": 67108897,
+      "level": 1,
+      "attribute": 32,
+      "race": "256",
+      "attack": 0,
+      "defense": 2,
+      "lscale": 0,
+      "rscale": 0,
+      "link_marker": 0
+    },
+    "strings": [
+      "Activate 1 of these effects",
+      "Special Summon 1 \"Vanquish Soul\" from your hand",
+      "Add 1 \"Vanquish Soul\" monster to your hand"
+    ]
+  },
+  {
+    "id": 29280200,
+    "name": "Vanquish Soul Dr. Mad Love",
+    "desc": "If this card is Normal or Special Summoned: You can add 1 \"Vanquish Soul\" Spell/Trap from your Deck to your hand. (Quick Effect): You can activate 1 of these effects, by revealing monster(s) in your hand with the listed Attribute(s);\n● DARK: 1 face-up monster your opponent controls loses 500 ATK/DEF.\n● DARK & EARTH: Return the 1 monster with the lowest DEF on the field to the hand (your choice, if tied).\nYou can only use each effect of \"Vanquish Soul Dr. Mad Love\" once per turn, and cannot activate more than 1 in the same Chain.",
+    "type": "Effect Monster",
+    "race": "Fiend",
+    "attribute": "DARK",
+    "level": 4,
+    "atk": 1200,
+    "defense": 2000,
+    "date": "",
+    "sets": [
+      {
+        "name": "Vanquish Soul",
+        "rarity": "Rare"
+      }
+    ],
+    "image": "https://arab-duelists.com/media/cards/29280200.jpg",
+    "data": {
+      "code": 29280200,
+      "alias": 0,
+      "setcodes": [
+        406
+      ],
+      "type": 33,
+      "level": 4,
+      "attribute": 32,
+      "race": "8",
+      "attack": 1200,
+      "defense": 2000,
+      "lscale": 0,
+      "rscale": 0,
+      "link_marker": 0
+    },
+    "strings": [
+      "Search 1 \"Vanquish Soul\" Spell/Trap",
+      "Activate 1 effect according to Attribute(s)",
+      "DARK: 1 opponent's monster loses 500 ATK/DEF",
+      "DARK & EARTH: Return 1 monster to the hand"
+    ]
+  },
+  {
+    "id": 29302858,
+    "name": "Vanquish Soul Razen",
+    "desc": "If this card is Normal or Special Summoned: You can add 1 non-Warrior \"Vanquish Soul\" monster from your Deck to your hand. (Quick Effect): You can activate 1 of these effects, by revealing monster(s) in your hand with the listed Attribute(s);\n● FIRE: This card cannot be destroyed by card effects this turn.\n● FIRE & DARK: Destroy all other monsters in this card's column.\nYou can only use each effect of \"Vanquish Soul Razen\" once per turn, and cannot activate more than 1 in the same Chain.",
+    "type": "Effect Monster",
+    "race": "Warrior",
+    "attribute": "FIRE",
+    "level": 4,
+    "atk": 1800,
+    "defense": 1500,
+    "date": "",
+    "sets": [
+      {
+        "name": "Vanquish Soul",
+        "rarity": "Rare"
+      }
+    ],
+    "image": "https://arab-duelists.com/media/cards/29302858.jpg",
+    "data": {
+      "code": 29302858,
+      "alias": 0,
+      "setcodes": [
+        406
+      ],
+      "type": 33,
+      "level": 4,
+      "attribute": 4,
+      "race": "1",
+      "attack": 1800,
+      "defense": 1500,
+      "lscale": 0,
+      "rscale": 0,
+      "link_marker": 0
+    },
+    "strings": [
+      "Search 1 non-Warrior \"Vanquish Soul\" monster",
+      "Activate 1 effect according to Attribute(s)",
+      "FIRE: Cannot be destroyed by card effects",
+      "FIRE & DARK: Destroy all monsters in this card's column"
+    ]
+  },
+  {
+    "id": 53330789,
+    "name": "Vanquish Soul Trinity Burst",
+    "desc": "Target 1 \"Vanquish Soul\" monster you control; Special Summon up to 2 \"Vanquish Soul\" monsters from your hand, with different names from each other, neither of which has the same original Attribute as the targeted monster (but negate their effects and return them to the hand during the End Phase), then you can return to the hand all cards your opponent controls that are in the same columns as the targeted monster you control and the monster(s) Special Summoned by this effect. You can only activate 1 \"Vanquish Soul Trinity Burst\" per turn.",
+    "type": "Trap Card",
+    "race": "Normal",
+    "attribute": "",
+    "level": 0,
+    "atk": 0,
+    "defense": 0,
+    "date": "",
+    "sets": [
+      {
+        "name": "Vanquish Soul",
+        "rarity": "Common"
+      }
+    ],
+    "image": "https://arab-duelists.com/media/cards/53330789.jpg",
+    "data": {
+      "code": 53330789,
+      "alias": 0,
+      "setcodes": [
+        406
+      ],
+      "type": 4,
+      "level": 0,
+      "attribute": 0,
+      "race": "0",
+      "attack": 0,
+      "defense": 0,
+      "lscale": 0,
+      "rscale": 0,
+      "link_marker": 0
+    },
+    "strings": [
+      "Special Summon \"Vanquish Soul\" monsters from your hand",
+      "Return to the hand all cards your opponent controls that are in the same columns as the targeted monster you control and the monster(s) Special Summoned by this effect?"
+    ]
+  },
+  {
+    "id": 54562327,
+    "name": "Stake your Soul!",
+    "desc": "Reveal 1 monster in your hand; Special Summon 1 \"Vanquish Soul\" monster with the same Attribute, but a different name, from your Deck, but return it to the hand during the End Phase. You can only activate 1 \"Stake your Soul!\" per turn.",
+    "type": "Spell Card",
+    "race": "Normal",
+    "attribute": "",
+    "level": 0,
+    "atk": 0,
+    "defense": 0,
+    "date": "",
+    "sets": [
+      {
+        "name": "Vanquish Soul",
+        "rarity": "Common"
+      }
+    ],
+    "image": "https://arab-duelists.com/media/cards/54562327.jpg",
+    "data": {
+      "code": 54562327,
+      "alias": 0,
+      "setcodes": [
+        406
+      ],
+      "type": 2,
+      "level": 0,
+      "attribute": 0,
+      "race": "0",
+      "attack": 0,
+      "defense": 0,
+      "lscale": 0,
+      "rscale": 0,
+      "link_marker": 0
+    },
+    "strings": [
+      "Special Summon 1 \"Vanquish Soul\" monster from your Deck",
+      "Summoned with \"Stake your Soul!\""
+    ]
+  },
+  {
+    "id": 55688914,
+    "name": "Vanquish Soul Pluton HG",
+    "desc": "During your opponent's turn, if you control no monsters, or only \"Vanquish Soul\" monsters, in your Main Monster Zone (Quick Effect): You can Special Summon this card from your hand. (Quick Effect): You can activate 1 of these effects, by revealing monster(s) in your hand with the listed Attribute(s);\n● FIRE: This card gains 3000 DEF until the end of this turn.\n● DARK & EARTH: This card gains 3000 ATK until the end of this turn.\nYou can only use each effect of \"Vanquish Soul Pluton HG\" once per turn, and cannot activate more than 1 in the same Chain.",
+    "type": "Effect Monster",
+    "race": "Zombie",
+    "attribute": "FIRE",
+    "level": 6,
+    "atk": 0,
+    "defense": 0,
+    "date": "",
+    "sets": [
+      {
+        "name": "Vanquish Soul",
+        "rarity": "Common"
+      }
+    ],
+    "image": "https://arab-duelists.com/media/cards/55688914.jpg",
+    "data": {
+      "code": 55688914,
+      "alias": 0,
+      "setcodes": [
+        406
+      ],
+      "type": 33,
+      "level": 6,
+      "attribute": 4,
+      "race": "16",
+      "attack": 0,
+      "defense": 0,
+      "lscale": 0,
+      "rscale": 0,
+      "link_marker": 0
+    },
+    "strings": [
+      "Special Summon this card from your hand",
+      "Activate 1 effect according to Attribute(s)",
+      "FIRE: This card gains 3000 DEF",
+      "DARK & EARTH: This card gains 3000 ATK"
+    ]
+  },
+  {
+    "id": 60883493,
+    "name": "Vanquish Soul Snow Devil",
+    "desc": "Reveal up to 1 each of DARK, EARTH, and FIRE monsters in your hand; apply the following effect(s) in sequence, based on the number revealed.\n● 1+: Inflict 400 damage to your opponent, then you can Special Summon 1 \"Vanquish Soul\" monster from your hand.\n● 2+: Inflict 600 damage to your opponent, also this turn, \"Vanquish Soul\" monsters you control cannot be destroyed by card effects.\n● 3: Inflict 800 damage to your opponent, then you can destroy all monsters on the field.\nYou can only activate 1 \"Vanquish Soul Snow Devil\" per turn.",
+    "type": "Trap Card",
+    "race": "Normal",
+    "attribute": "",
+    "level": 0,
+    "atk": 0,
+    "defense": 0,
+    "date": "",
+    "sets": [
+      {
+        "name": "Vanquish Soul",
+        "rarity": "Common"
+      }
+    ],
+    "image": "https://arab-duelists.com/media/cards/60883493.jpg",
+    "data": {
+      "code": 60883493,
+      "alias": 0,
+      "setcodes": [
+        406
+      ],
+      "type": 4,
+      "level": 0,
+      "attribute": 0,
+      "race": "0",
+      "attack": 0,
+      "defense": 0,
+      "lscale": 0,
+      "rscale": 0,
+      "link_marker": 0
+    },
+    "strings": [
+      "Apply effects based on what you reveal",
+      "Special Summon 1 \"Vanquish Soul\" monster from your hand?",
+      "Affected by \"Vanquish Soul Snow Devil\": \"Vanquish Soul\" monsters they control cannot be destroyed by card effects this turn",
+      "Destroy all monsters on the field?"
+    ]
+  },
+  {
+    "id": 66401502,
+    "name": "Vanquish Soul Pantera",
+    "desc": "If you control no monsters in your Main Monster Zone: You can Special Summon this card from your hand. (Quick Effect): You can activate 1 of these effects, by revealing monster(s) in your hand with the listed Attribute(s);\n● EARTH: This card cannot be destroyed by battle this turn.\n● EARTH & FIRE: Destroy all Spells/Traps in this card's column.\nYou can only use each effect of \"Vanquish Soul Pantera\" once per turn, and cannot activate more than 1 in the same Chain.",
+    "type": "Effect Monster",
+    "race": "Beast-Warrior",
+    "attribute": "EARTH",
+    "level": 4,
+    "atk": 1700,
+    "defense": 1900,
+    "date": "",
+    "sets": [
+      {
+        "name": "Vanquish Soul",
+        "rarity": "Common"
+      }
+    ],
+    "image": "https://arab-duelists.com/media/cards/66401502.jpg",
+    "data": {
+      "code": 66401502,
+      "alias": 0,
+      "setcodes": [
+        406
+      ],
+      "type": 33,
+      "level": 4,
+      "attribute": 1,
+      "race": "32768",
+      "attack": 1700,
+      "defense": 1900,
+      "lscale": 0,
+      "rscale": 0,
+      "link_marker": 0
+    },
+    "strings": [
+      "Special Summon this card from your hand",
+      "Activate 1 effect according to Attribute(s)",
+      "EARTH: Cannot be destroyed by battle this turn",
+      "EARTH & FIRE: Destroy Spells/Traps in the same column"
+    ]
+  },
+  {
+    "id": 80738884,
+    "name": "Vanquish Soul Calamity Caesar",
+    "desc": "When an opponent's Spell/Trap Card, or monster effect, is activated that targets a card(s) you control, while you control a \"Vanquish Soul\" monster: Negate the activation, and if you do, destroy that card, then you can inflict damage to your opponent equal to the ATK of 1 \"Vanquish Soul\" monster you control. You can only activate 1 \"Vanquish Soul Calamity Caesar\" per turn.",
+    "type": "Trap Card",
+    "race": "Counter",
+    "attribute": "",
+    "level": 0,
+    "atk": 0,
+    "defense": 0,
+    "date": "",
+    "sets": [
+      {
+        "name": "Vanquish Soul",
+        "rarity": "Rare"
+      }
+    ],
+    "image": "https://arab-duelists.com/media/cards/80738884.jpg",
+    "data": {
+      "code": 80738884,
+      "alias": 0,
+      "setcodes": [
+        406
+      ],
+      "type": 1048580,
+      "level": 0,
+      "attribute": 0,
+      "race": "0",
+      "attack": 0,
+      "defense": 0,
+      "lscale": 0,
+      "rscale": 0,
+      "link_marker": 0
+    },
+    "strings": [
+      "Negate the activation of a targeting effect",
+      "Inflict damage to your opponent equal to the ATK of 1 \"Vanquish Soul\" monster you control?"
+    ]
+  },
+  {
+    "id": 91073013,
+    "name": "Vanquish Soul Caesar Valius",
+    "desc": "During the Main Phase (Quick Effect): You can target 1 non-Dragon \"Vanquish Soul\" monster you control; return it to the hand, and if you do, Special Summon this card from your hand. (Quick Effect): You can activate 1 of these effects, by revealing monster(s) in your hand with the listed Attribute(s);\n● EARTH: This face-up card is unaffected by your opponent's activated effects this turn.\n● EARTH, FIRE, & DARK: Destroy 1 other card on the field.\nYou can only use each effect of \"Vanquish Soul Caesar Valius\" once per turn, and cannot activate more than 1 in the same Chain.",
+    "type": "Effect Monster",
+    "race": "Dragon",
+    "attribute": "EARTH",
+    "level": 8,
+    "atk": 3000,
+    "defense": 1500,
+    "date": "",
+    "sets": [
+      {
+        "name": "Vanquish Soul",
+        "rarity": "Rare"
+      }
+    ],
+    "image": "https://arab-duelists.com/media/cards/91073013.jpg",
+    "data": {
+      "code": 91073013,
+      "alias": 0,
+      "setcodes": [
+        406
+      ],
+      "type": 33,
+      "level": 8,
+      "attribute": 1,
+      "race": "8192",
+      "attack": 3000,
+      "defense": 1500,
+      "lscale": 0,
+      "rscale": 0,
+      "link_marker": 0
+    },
+    "strings": [
+      "Special Summon this card from your hand",
+      "Activate 1 effect according to Attribute(s)",
+      "EARTH: Unaffected by your opponent's activated effects",
+      "EARTH, FIRE, & DARK: Destroy 1 other card on the field",
+      "Unaffected by your opponent's activated effects"
+    ]
+  },
+  {
+    "id": 91951471,
+    "name": "Vanquish Soul Dust Devil",
+    "desc": "Target 1 \"Vanquish Soul\" monster you control; change its battle position, then you can change face-up monsters your opponent controls to face-down Defense Position, up to the number of \"Vanquish Soul\" monsters you control with different names. You can only activate 1 \"Vanquish Soul Dust Devil\" per turn.",
+    "type": "Spell Card",
+    "race": "Quick-Play",
+    "attribute": "",
+    "level": 0,
+    "atk": 0,
+    "defense": 0,
+    "date": "",
+    "sets": [
+      {
+        "name": "Vanquish Soul",
+        "rarity": "Common"
+      }
+    ],
+    "image": "https://arab-duelists.com/media/cards/91951471.jpg",
+    "data": {
+      "code": 91951471,
+      "alias": 0,
+      "setcodes": [
+        406
+      ],
+      "type": 65538,
+      "level": 0,
+      "attribute": 0,
+      "race": "0",
+      "attack": 0,
+      "defense": 0,
+      "lscale": 0,
+      "rscale": 0,
+      "link_marker": 0
+    },
+    "strings": [
+      "Change the battle position of 1 \"Vanquish Soul\" monster",
+      "Change face-up monsters your opponent controls to face-down Defense Position, up to the number of \"Vanquish Soul\" monsters you control with different names?"
+    ]
+  },
+  {
+    "id": 92895501,
+    "name": "Vanquish Soul Heavy Borger",
+    "desc": "During the Main Phase (Quick Effect): You can target 1 non-Machine \"Vanquish Soul\" monster you control; return it to the hand, and if you do, Special Summon this card from your hand. (Quick Effect): You can activate 1 of these effects, by revealing monster(s) in your hand with the listed Attribute(s);\n● DARK: Draw 1 card.\n● EARTH & FIRE: Inflict 1500 damage to your opponent.\nYou can only use each effect of \"Vanquish Soul Heavy Borger\" once per turn, and cannot activate more than 1 in the same Chain.",
+    "type": "Effect Monster",
+    "race": "Machine",
+    "attribute": "DARK",
+    "level": 7,
+    "atk": 2500,
+    "defense": 1500,
+    "date": "",
+    "sets": [
+      {
+        "name": "Vanquish Soul",
+        "rarity": "Rare"
+      }
+    ],
+    "image": "https://arab-duelists.com/media/cards/92895501.jpg",
+    "data": {
+      "code": 92895501,
+      "alias": 0,
+      "setcodes": [
+        406
+      ],
+      "type": 33,
+      "level": 7,
+      "attribute": 32,
+      "race": "32",
+      "attack": 2500,
+      "defense": 1500,
+      "lscale": 0,
+      "rscale": 0,
+      "link_marker": 0
+    },
+    "strings": [
+      "Special Summon this card from your hand",
+      "Activate 1 effect according to Attribute(s)",
+      "DARK: Draw 1 card",
+      "EARTH & FIRE: Inflict 1500 damage to your opponent"
+    ]
+  }
+]

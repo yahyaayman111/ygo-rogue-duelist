@@ -244,6 +244,11 @@
    "setcode": 62,
    "name": "Worm",
    "monsters": 6
+  },
+  {
+   "setcode": 406,
+   "name": "Vanquish Soul",
+   "monsters": 8
   }
  ]
 }

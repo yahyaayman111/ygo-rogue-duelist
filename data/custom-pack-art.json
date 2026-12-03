@@ -63,6 +63,15 @@
       "art": "poop",
       "tint": "#c9a26b",
       "theme": "Useless Normal Monsters and weak tributes"
+    },
+    {
+      "id": "CUSTOM-VANQUISH-SOUL",
+      "name": "Vanquish Soul",
+      "card": 29302858,
+      "boss": "Vanquish Soul Razen",
+      "tint": "#df5637",
+      "theme": "Fire, Earth, and Dark combat specialists",
+      "min_cards": 14
     }
   ]
 }

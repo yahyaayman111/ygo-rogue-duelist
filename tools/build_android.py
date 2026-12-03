@@ -1,7 +1,7 @@
 """Rebuild the offline Android APK from the current desktop campaign and assets."""
 from pathlib import Path
 import sys,json,shutil,zipfile,subprocess,hashlib,time,os,sqlite3
-from PIL import Image
+from PIL import Image,ImageOps
 from mobile_bundle import web_files
 import safe_write;safe_write.install()
 ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT))
@@ -102,10 +102,20 @@ def sync():
  if vendor.exists():vendor.write_text(vendor.read_text(encoding='utf8').replace('t.counters[a]=c','t.counters[c]=a'),encoding='utf8')
  for name in ['engine-data.json','scripts.json']:
   if not (WEB/name).exists():copy(old/name,WEB/name)
- import custom_cards
- engine_data=json.loads((WEB/'engine-data.json').read_text(encoding='utf8'))
- scripts=json.loads((WEB/'scripts.json').read_text(encoding='utf8'))
- scripts['rogue-rng.lua']=(ROOT/'runtime/script/rogue-rng.lua').read_text(encoding='utf8')
+  import custom_cards
+  engine_data=json.loads((WEB/'engine-data.json').read_text(encoding='utf8'))
+  scripts=json.loads((WEB/'scripts.json').read_text(encoding='utf8'))
+  official_additions=json.loads((ROOT/'data/official-additions.json').read_text(encoding='utf8'))
+  for card in official_additions:
+   # The generated record carries the corrected setcodes from data/official-card-requests.json, so it wins over the
+   # bundled CDB entry instead of only filling in cards the CDB lacks.
+   cid=int(card['id']);engine_data[str(cid)]=card['data']
+   script_name=f'c{cid}.lua'
+   script_path=next((folder/script_name for folder in (ROOT/'runtime/script/official',ROOT/'runtime/script/custom') if (folder/script_name).is_file()),None)
+   if script_name not in scripts and script_path:scripts[script_name]=script_path.read_text(encoding='utf8')
+   if card['data']['type']&1 and not card['data']['type']&32 and script_name not in scripts:continue
+   if script_name not in scripts:raise RuntimeError(f'Official addition {cid} requires a duel script at runtime/script/official or runtime/script/custom.')
+  scripts['rogue-rng.lua']=(ROOT/'runtime/script/rogue-rng.lua').read_text(encoding='utf8')
  # Randomized cards (random_cards.py): every one runs on this shared block library.
  scripts['randomizer.lua']=(ROOT/'data/randomizer/randomizer.lua').read_text(encoding='utf8')
  scripts['c24096228.lua']=(ROOT/'runtime/script/official/c24096228.lua').read_text(encoding='utf8')
@@ -169,6 +179,17 @@ def sync():
     if source.suffix.lower()=='.jpg':im=im.convert('RGB')
     im.save(dest,quality=85,optimize=True)
   else:copy(source,dest)
+ # Private Arabic card faces live under the git-ignored local/ directory. They
+ # override shipped art only in generated build assets; the upstream source
+ # images remain unchanged, and an absent override keeps the original face.
+ arabic_cards=ROOT/'local/arabic-mod/cards'
+ if arabic_cards.is_dir():
+  for source in sorted(arabic_cards.glob('*.jpg')):
+   if not source.stem.isdigit() or int(source.stem) not in ids:continue
+   dest=WEB/'assets/cards'/source.name;dest.parent.mkdir(parents=True,exist_ok=True)
+   with Image.open(source) as im:
+    im=ImageOps.exif_transpose(im).convert('RGB');im.thumbnail((288,420),Image.Resampling.LANCZOS)
+    im.save(dest,quality=85,optimize=True)
  for card in game.CARDS:
   if card['data']['type']&0x80000:
    source=ROOT/'assets/cards'/f'{card["id"]}.jpg';dest=WEB/'assets/fields'/source.name;dest.parent.mkdir(exist_ok=True)
