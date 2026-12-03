@@ -1,3 +1,7 @@
+> The original English README, kept for reference. The Arabic edition's README
+> is [README.md](README.md); attribution and rights are in
+> [ATTRIBUTION.md](ATTRIBUTION.md).
+
 # Yu-Gi-Oh! Rogue Duelist
 
 A single-player roguelike deckbuilder built on Yu-Gi-Oh! duels: pick a duelist, draft from era-accurate booster packs, collect relics and fight through a campaign of CPU opponents.

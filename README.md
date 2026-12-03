@@ -13,6 +13,17 @@
 ورسومها وموسيقاها ملك لأصحابها. README الأصلي بالإنجليزية في
 [README.en.md](README.en.md).
 
+## المشروع الأصلي والمطوّر
+
+اللعبة كلها — الفكرة والكود ومحرك المبارزات والذكاء الاصطناعي والمحتوى — من
+تطوير **Thronior**، صاحب مشروع
+[Yu-Gi-Oh! Rogue Duelist](https://github.com/Thronior/ygo-rogue-duelist)
+([صفحة اللعبة على itch.io](https://thronior.itch.io/ygo-rogue)). هذه النسخة
+مبنية على عمله عند الإصدار v0.2.53، ولا شيء فيها يقلّل من فضله.
+
+إن أعجبتك اللعبة فادعمه: العب النسخة الأصلية، وامنح المستودع نجمة، وشارك
+اللعبة. تفاصيل الإسناد والحقوق كاملة في [ATTRIBUTION.md](ATTRIBUTION.md).
+
 ## ما الذي تضيفه هذه النسخة؟
 
 - **واجهة عربية من اليمين إلى اليسار (RTL)** مع خط عربي مناسب، ضمن نظام
@@ -29,7 +40,9 @@
 
 ## التنزيل والتثبيت على أندرويد
 
-الملف: `YGO-Rogue-Arabic.apk` (حوالي 238 ميغابايت).
+نزّل من صفحة [الإصدارات](https://github.com/yahyaayman111/ygo-rogue-duelist/releases/latest):
+[YGO-Rogue-Arabic.apk](https://github.com/yahyaayman111/ygo-rogue-duelist/releases/latest/download/YGO-Rogue-Arabic.apk)
+(حوالي 238 ميغابايت).
 
 1. نزّل ملف APK إلى هاتفك.
 2. افتح الملف واسمح بتثبيت التطبيقات من هذا المصدر إن طلب أندرويد ذلك.
@@ -109,15 +122,18 @@ python tools/test_expansion.py
 
 كود المشروع الأصلي منشور تحت رخصة CC0 1.0. المشروع غير رسمي وغير مرتبط
 بشركة كونامي. بطاقات يو-جي-أو! وشخصياتها ورسومها وموسيقاها ملك لأصحابها،
-ولا تُستخدم هنا إلا في مشروع خاص/تعليمي. راجع `LICENSE` و
-`assets/CREDITS.md`.
+ولا تُستخدم هنا إلا في مشروع خاص/تعليمي. راجع [ATTRIBUTION.md](ATTRIBUTION.md)
+و`LICENSE` و`assets/CREDITS.md`.
 
 ## شكر وتقدير
 
-- [Thronior/ygo-rogue-duelist](https://github.com/Thronior/ygo-rogue-duelist)
-  للمشروع الأصلي ومحرك المبارزات والذكاء الاصطناعي.
+- **Thronior**، مطوّر
+  [Yu-Gi-Oh! Rogue Duelist](https://github.com/Thronior/ygo-rogue-duelist)،
+  للمشروع الأصلي ومحرك المبارزات والذكاء الاصطناعي. ادعمه على
+  [itch.io](https://thronior.itch.io/ygo-rogue).
 - [Arab-Duelists](https://arab-duelists.com/) لأسماء البطاقات ونصوصها
   وصورها العربية.
 - مشروع EDOPro وYGOPro وocgcore لمحرك القواعد والسكربتات.
+- كل مصادر الأصول الأخرى في [assets/CREDITS.md](assets/CREDITS.md).
 
 </div>

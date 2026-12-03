@@ -1,8 +1,10 @@
-# Private Arabic mod
+# Arabic mod
 
 This branch builds a separate, Arabic-localized APK from the public
-`Thronior/ygo-rogue-duelist` source. It does not modify the original APK or its
-saves at `G:\My Drive\apk\YGO-Rogue-Android.apk`.
+`Thronior/ygo-rogue-duelist` source (the game itself is Thronior's work; see
+[ATTRIBUTION.md](../ATTRIBUTION.md)). The mod gets its own application id and
+signing key, so it installs beside the original app and does not touch the
+original APK or its saves.
 
 ## What the mod does
 
