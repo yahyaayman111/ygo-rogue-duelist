@@ -1,3 +1,5 @@
+<div dir="rtl">
+
 # يو-جي-أو! روغ ديوليست — النسخة العربية
 
 لعبة بناء مجموعات (Deckbuilder) فردية بأسلوب Roguelike مبنية على مبارزات
@@ -117,3 +119,5 @@ python tools/test_expansion.py
 - [Arab-Duelists](https://arab-duelists.com/) لأسماء البطاقات ونصوصها
   وصورها العربية.
 - مشروع EDOPro وYGOPro وocgcore لمحرك القواعد والسكربتات.
+
+</div>
