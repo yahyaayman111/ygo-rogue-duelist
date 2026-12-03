@@ -9,9 +9,10 @@ export const LANGUAGES=[
 const KEY='ygo-language',codes=new Set(LANGUAGES.map(l=>l[0]));
 export function savedLanguage(){try{const v=localStorage.getItem(KEY);return codes.has(v)?v:null}catch{return null}}
 // The browser's preferred languages pick the default; Chinese variants all use Simplified Chinese.
+// This is the Arabic edition, so a device with no supported language starts in Arabic.
 export function browserLanguage(){
  for(const tag of navigator.languages?.length?navigator.languages:[navigator.language||'en']){const code=String(tag).toLowerCase().split(/[-_]/)[0];if(codes.has(code))return code}
- return 'en';
+ return 'ar';
 }
 let lang='en',locale='en-US',ui=new Map(),patterns=[],cards=null,cardMaps=null,memo=new Map(),observer=null,content=null,cleanText=s=>s;
 export const currentLanguage=()=>lang;

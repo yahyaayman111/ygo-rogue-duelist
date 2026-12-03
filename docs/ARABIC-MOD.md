@@ -26,6 +26,8 @@ original APK or its saves.
 | --- | --- |
 | Language list, RTL toggle | `android/web/i18n.js` |
 | Arabic UI translations | `data/i18n/ui/ar.json` |
+| Curated UI terms (always win) | `data/i18n/ui/ar.overrides.json` |
+| Post-translation wording fixes | `data/i18n/ui/ar.replacements.json` |
 | Arabic card text | `data/i18n/cards/ar.json` |
 | Arabic set/archetype names | `data/i18n/system/ar.json` |
 | Downloaded Arabic card faces | `local/arabic-mod/cards/<id>.jpg` (git-ignored) |
@@ -54,8 +56,11 @@ python tools/import_arab_duelists.py --ids 29302858 92895501 --delay 1.0
 
 The importer uses only public `/cards/<id>` pages and `/media/cards/<id>.jpg`
 images (never the site's `/api/`). Existing translations and images are kept
-unless `--overwrite` is given. A card with no public page keeps its English text
-and artwork; the run prints its ID and `404`.
+unless `--overwrite` is given. When `/cards/<passcode>` answers 404, it searches
+the public card search by the card's English name and uses the matching page
+(the site sometimes numbers a page one above the passcode: Monster Reborn is
+`83764719` there). A card the site does not list at all keeps its English art;
+its name and text are filled by `tools/i18n/translate_ar_missing_cards.py`.
 
 After an import, rebuild the language bundle (the APK build does this too):
 
@@ -64,6 +69,27 @@ python tools/i18n/bootstrap_ar.py
 python tools/i18n/build_bundles.py
 node android/test_i18n.mjs
 ```
+
+## Translate the interface and the duel options
+
+Card names, card text and card faces come from Arab-Duelists. The interface and
+the engine's option strings are translated separately:
+
+```powershell
+python tools/i18n/translate_ar.py              # UI catalog + booster names
+python tools/i18n/translate_ar_card_strings.py # card option strings (c .strings)
+python tools/i18n/translate_ar_missing_cards.py # cards the site has no page for
+```
+
+- `data/i18n/ui/ar.overrides.json` holds curated terms and always wins.
+- `data/i18n/ui/ar.replacements.json` fixes recurring machine-translation
+  mistakes (`surface of the ship` for Deck, `Lebanese pounds` for LP, and so on).
+- Card and archetype names found inside a translated sentence are replaced with
+  their Arabic names.
+- Translations are cached under `local/i18n/`, so a rerun only asks the service
+  for new strings. `--force` is not needed; delete the cache file to redo one.
+- `translate_ar.py` also translates the booster names from `data/packs.json` and
+  `data/custom-packs.json`, so the shop and pack screens are Arabic too.
 
 ## Add a card that is already in the bundled CDB
 
@@ -178,10 +204,16 @@ shops, curses and save recovery.
 
 ## Current limitations
 
-- The interface has a first Arabic seed (`data/i18n/ui/ar.json`, 37 translated
-  keys); the remaining UI strings stay English until translated. Card names,
-  card text and card faces are Arabic wherever Arab-Duelists has a page.
-- 48 cards in the current pool have no Arab-Duelists page; they keep English
-  text and original art.
+- The interface is machine-translated (all 5,100+ catalog strings) with curated
+  terms in `data/i18n/ui/ar.overrides.json`; some wording can be improved.
+  Edit `data/i18n/ui/ar.json` and rebuild. The app starts in Arabic unless the
+  player saved another language.
+- The importer finds a page by name when `/cards/<passcode>` answers 404 (the
+  site sometimes numbers a page one above the passcode). Cards with no page at
+  all, and this project's custom cards, get a machine-translated name/text and
+  keep their English art; `tools/i18n/translate_ar_missing_cards.py` fills them.
+- Duel option strings (`c.strings`) are machine-translated by
+  `tools/i18n/translate_ar_card_strings.py`; card names and effect text stay
+  from Arab-Duelists.
 - The build is a private, self-signed APK. It cannot update the upstream app and
   the upstream app cannot update it.

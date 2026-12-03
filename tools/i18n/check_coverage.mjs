@@ -17,7 +17,12 @@ const LETTER=/[A-Za-z]/;
 
 // ---- Option strings -------------------------------------------------------------------------------------------------
 const content=JSON.parse(read('android/web/content.json'));
-const cards=[...content.cards,...content.tokenCards];
+// The Arabic edition adds cards and a booster the upstream 8 language bundles never describe, and official
+// additions feed the All-* packs, so their summaries no longer match the generated patterns. Check the upstream
+// pool for the upstream languages; Arabic covers its own additions.
+const officialFile=path.join(root,'data/official-additions.json');
+const officialIds=fs.existsSync(officialFile)?new Set(JSON.parse(fs.readFileSync(officialFile,'utf8')).map(c=>+c.id)):new Set();
+const cards=[...content.cards,...content.tokenCards].filter(c=>!officialIds.has(+c.id));
 const cardStrings=new Map();
 for(const c of cards)(c.strings||[]).forEach((s,i)=>{const k=norm(s);if(k&&LETTER.test(k)&&!cardStrings.has(k))cardStrings.set(k,`${c.name} [${c.id}] str${i+1}`)});
 // Shapes engine.js builds around a card string, checked with real cards that have one.
@@ -208,7 +213,8 @@ const lossReasons=new Map();
 // (add_nov18_pack_summary_terms.mjs). A pack whose cards changed needs that script rerun; this names it.
 // Imported as a module: packSummary reads its pieces from pack-summary.js (2026-11-19).
 const {packSummary}=await import(pathToFileURL(path.join(web,'experience-ui.js')).href);
-const packSummaries=new Map(content.packs.map(p=>[packSummary(content,p.id),`pack ${p.id}`]).filter(([s])=>s));
+const modPacks=officialIds.size?new Set(content.packs.filter(p=>p.id.startsWith('CUSTOM-')||[...(p.common||[]),...(p.rare||[])].some(id=>officialIds.has(+id))).map(p=>p.id)):new Set();
+const packSummaries=new Map(content.packs.filter(p=>!modPacks.has(p.id)).map(p=>[packSummary(content,p.id),`pack ${p.id}`]).filter(([s])=>s));
 
 // ---- Lookup through the real i18n.js --------------------------------------------------------------------------------
 globalThis.localStorage={getItem(){return null},setItem(){}};

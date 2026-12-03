@@ -116,6 +116,12 @@ await i18n.setLanguage('ar',{remember:false});
 assert.equal(document.documentElement.dir,'rtl','Arabic uses right-to-left layout');
 assert.equal(document.documentElement.lang,'ar','Arabic uses the correct document language');
 assert.equal(i18n.t('Settings'),'الإعدادات','Arabic UI translation');
+// Card names, card text and duel option strings come from the Arabic card table and must win over the UI seed.
+i18n.attachContent({cards:[{id:7089711,name:'Hane-Hane',desc:"FLIP: Select 1 monster on the field and return it to its owner's hand.",strings:['Special Summon this card from your hand']}],tokenCards:[],archetypes:[]});
+assert.equal(i18n.t('Hane-Hane'),'هين-هين','Arabic card name');
+assert.equal(i18n.t("FLIP: Select 1 monster on the field and return it to its owner's hand."),'قلب: استهدف وحش 1 في الملعب وأعده إلى يد مالكه.','Arabic card text');
+assert.notEqual(i18n.t('Special Summon this card from your hand'),'Special Summon this card from your hand','Arabic duel option string');
+assert.equal(i18n.t('All your pulls'),'كل سحباتك','Arabic pack screen label');
 await i18n.setLanguage('en',{remember:false});
 // Every reachable option string and hover text has a translation in every language (tools/i18n/check_coverage.mjs).
 const {execFileSync}=await import('child_process');
